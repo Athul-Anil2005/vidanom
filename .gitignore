@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Video files
+*.mp4
+*.avi
+*.mov
+frames/
+
+# Results
+*.png
+*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
